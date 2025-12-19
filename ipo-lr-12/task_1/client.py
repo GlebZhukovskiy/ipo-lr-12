@@ -1,6 +1,5 @@
 #zhukovskiy
 
-
 class Client:
     def __init__(self, name, cargo_weight, is_vip=False):
         if not isinstance(name, str) or not name.strip():
