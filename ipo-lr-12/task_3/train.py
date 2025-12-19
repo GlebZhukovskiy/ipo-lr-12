@@ -1,4 +1,4 @@
-#zhukovskiy
+#zhukovskiy 
 
 from task_2.vehicle import Vehicle
 
